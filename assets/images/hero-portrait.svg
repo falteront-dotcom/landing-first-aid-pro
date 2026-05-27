@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b3b7a"/>
+      <stop offset="100%" stop-color="#28d7ee"/>
+    </linearGradient>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef7ff"/>
+      <stop offset="100%" stop-color="#f7fbff"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#28d7ee" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#8b7cf6" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="600" height="700" fill="url(#bg2)" rx="44"/>
+  <!-- Decorative circles -->
+  <circle cx="480" cy="120" r="80" fill="url(#glow)"/>
+  <circle cx="100" cy="550" r="60" fill="url(#glow)" opacity="0.5"/>
+  <!-- Shield emblem -->
+  <g transform="translate(300,260)">
+    <path d="M0-120L100-70v70c0 56-42 94-100 112C-58 164-100 126-100 70V-70z" fill="url(#bg1)" opacity="0.12" stroke="url(#bg1)" stroke-width="2"/>
+    <!-- Medical cross inside shield -->
+    <rect x="-18" y="-65" width="36" height="90" rx="6" fill="url(#bg1)" opacity="0.85"/>
+    <rect x="-45" y="-38" width="90" height="36" rx="6" fill="url(#bg1)" opacity="0.85"/>
+    <!-- Heart line -->
+    <path d="M-60 30 L-30 30 L-20 10 L-5 50 L10 0 L25 30 L60 30" fill="none" stroke="#28d7ee" stroke-width="3" opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Title text area -->
+  <text x="300" y="440" text-anchor="middle" font-family="Manrope,system-ui,sans-serif" font-weight="800" font-size="22" fill="#071f46" letter-spacing="-0.03em">МЕДИЦИНА КАТАСТРОФ</text>
+  <text x="300" y="472" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="600" font-size="14" fill="#65748b" letter-spacing="0.12em">ПЕРВАЯ ПОМОЩЬ · БЖД · РХБ ЗАЩИТА</text>
+  <!-- Decorative line -->
+  <line x1="220" y1="500" x2="380" y2="500" stroke="url(#bg1)" stroke-width="2" opacity="0.3" stroke-linecap="round"/>
+  <!-- Stats row -->
+  <g transform="translate(100,540)">
+    <text x="0" y="0" font-family="Manrope,system-ui,sans-serif" font-weight="800" font-size="28" fill="#071f46">к.м.н.</text>
+    <text x="0" y="22" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#65748b">Кандидат медицинских наук</text>
+  </g>
+  <g transform="translate(300,540)">
+    <text x="0" y="0" font-family="Manrope,system-ui,sans-serif" font-weight="800" font-size="28" fill="#071f46">19 лет</text>
+    <text x="0" y="22" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#65748b">Научно-педагогический стаж</text>
+  </g>
+  <g transform="translate(460,540)">
+    <text x="0" y="0" font-family="Manrope,system-ui,sans-serif" font-weight="800" font-size="28" fill="#071f46">~8000</text>
+    <text x="0" y="22" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#65748b">Обучающихся ежегодно</text>
+  </g>
+  <!-- SPbSU reference -->
+  <text x="300" y="640" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="13" fill="#0b3b7a" letter-spacing="0.08em">СПбГУ · МЕДИЦИНСКИЙ ИНСТИТУТ</text>
+  <text x="300" y="662" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#65748b">Кафедра основ медицинских и специальных знаний</text>
+</svg>

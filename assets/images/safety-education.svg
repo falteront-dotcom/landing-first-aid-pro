@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b3b7a"/>
+      <stop offset="100%" stop-color="#28d7ee"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef7ff"/>
+      <stop offset="100%" stop-color="#f7fbff"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#g2)" rx="36"/>
+  <!-- Education: open book with medical symbols -->
+  <g transform="translate(300,170)">
+    <!-- Open book -->
+    <path d="M-100 20 Q-50-20 0-30 Q50-20 100 20 Q50 40 0 50 Q-50 40-100 20z" fill="url(#g1)" opacity="0.1" stroke="url(#g1)" stroke-width="1.5"/>
+    <line x1="0" y1="-30" x2="0" y2="50" stroke="url(#g1)" stroke-width="1.5" opacity="0.4"/>
+    <!-- Pages lines -->
+    <line x1="-70" y1="5" x2="-20" y2="-5" stroke="url(#g1)" stroke-width="1" opacity="0.2"/>
+    <line x1="-65" y1="15" x2="-15" y2="5" stroke="url(#g1)" stroke-width="1" opacity="0.2"/>
+    <line x1="70" y1="5" x2="20" y2="-5" stroke="url(#g1)" stroke-width="1" opacity="0.2"/>
+    <line x1="65" y1="15" x2="15" y2="5" stroke="url(#g1)" stroke-width="1" opacity="0.2"/>
+    <!-- Graduation cap above -->
+    <g transform="translate(0,-70)">
+      <path d="M-40 0 L0-15 L40 0 L0 8z" fill="url(#g1)" opacity="0.6"/>
+      <rect x="-2" y="8" width="4" height="20" fill="url(#g1)" opacity="0.4"/>
+      <path d="M-3 28 Q0 32 3 28" fill="none" stroke="url(#g1)" stroke-width="1.5" opacity="0.4"/>
+      <!-- Tassel -->
+      <line x1="40" y1="0" x2="48" y2="15" stroke="url(#g1)" stroke-width="1.5" opacity="0.4"/>
+      <circle cx="48" cy="17" r="2" fill="url(#g1)" opacity="0.4"/>
+    </g>
+    <!-- Discipline icons around -->
+    <g opacity="0.35">
+      <!-- Heart -->
+      <path d="M-140-20 C-140-35-155-35-155-20 C-155-5-140 5-140 15 C-140 5-125-5-125-20 C-125-35-140-35-140-20z" fill="#ff5a6a" transform="scale(0.6)"/>
+      <!-- Shield -->
+      <path d="M130-30 L145-22 L145-8 C145 2 130 10 130 10 C130 10 115 2 115-8 L115-22z" fill="url(#g1)" stroke="url(#g1)" stroke-width="1"/>
+      <!-- Radiation symbol -->
+      <circle cx="0" cy="80" r="8" fill="none" stroke="url(#g1)" stroke-width="2"/>
+      <path d="M-3 72 L0 80 L3 72" fill="url(#g1)" opacity="0.5"/>
+      <path d="M-7 86 L0 80 L7 86" fill="url(#g1)" opacity="0.5"/>
+    </g>
+  </g>
+  <text x="300" y="340" text-anchor="middle" font-family="Manrope,system-ui,sans-serif" font-weight="800" font-size="18" fill="#071f46" letter-spacing="-0.03em">ОБРАЗОВАНИЕ</text>
+  <text x="300" y="365" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#65748b" letter-spacing="0.1em">БЖД · ПЕРВАЯ ПОМОЩЬ · МЕДИЦИНА КАТАСТРОФ</text>
+  <text x="300" y="385" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#65748b" letter-spacing="0.08em">~8000 ОБУЧАЮЩИХСЯ ЕЖЕГОДНО</text>
+</svg>

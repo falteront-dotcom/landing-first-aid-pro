@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b3b7a"/>
+      <stop offset="100%" stop-color="#28d7ee"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef7ff"/>
+      <stop offset="100%" stop-color="#f7fbff"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#g2)" rx="36"/>
+  <!-- Emergency algorithm: flowchart -->
+  <g transform="translate(300,180)">
+    <!-- Decision diamond -->
+    <path d="M0-80 L50-40 L0 0 L-50-40z" fill="url(#g1)" opacity="0.15" stroke="url(#g1)" stroke-width="1.5"/>
+    <text x="0" y="-38" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="10" fill="#0b3b7a">ЧС?</text>
+    <!-- Arrows down -->
+    <line x1="0" y1="0" x2="-60" y2="50" stroke="url(#g1)" stroke-width="1.5" opacity="0.4"/>
+    <line x1="0" y1="0" x2="60" y2="50" stroke="url(#g1)" stroke-width="1.5" opacity="0.4"/>
+    <!-- Action boxes -->
+    <rect x="-100" y="50" width="80" height="30" rx="6" fill="url(#g1)" opacity="0.2" stroke="url(#g1)" stroke-width="1"/>
+    <text x="-60" y="70" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="600" font-size="10" fill="#0b3b7a">Первая помощь</text>
+    <rect x="20" y="50" width="80" height="30" rx="6" fill="url(#g1)" opacity="0.2" stroke="url(#g1)" stroke-width="1"/>
+    <text x="60" y="70" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="600" font-size="10" fill="#0b3b7a">Эвакуация</text>
+    <!-- Converge to result -->
+    <line x1="-60" y1="80" x2="0" y2="110" stroke="url(#g1)" stroke-width="1.5" opacity="0.3"/>
+    <line x1="60" y1="80" x2="0" y2="110" stroke="url(#g1)" stroke-width="1.5" opacity="0.3"/>
+    <rect x="-45" y="110" width="90" height="28" rx="14" fill="url(#g1)" opacity="0.3"/>
+    <text x="0" y="128" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="10" fill="white">Безопасность</text>
+    <!-- Decorative pulse -->
+    <path d="M-150-20 L-110-20 L-100-40 L-90 0 L-80-20 L-50-20" fill="none" stroke="#28d7ee" stroke-width="2" opacity="0.3" stroke-linecap="round"/>
+  </g>
+  <text x="300" y="350" text-anchor="middle" font-family="Manrope,system-ui,sans-serif" font-weight="800" font-size="18" fill="#071f46" letter-spacing="-0.03em">АЛГОРИТМЫ ДЕЙСТВИЙ</text>
+  <text x="300" y="375" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#65748b" letter-spacing="0.1em">СИТУАЦИОННЫЕ ЗАДАЧИ · ДЕЛОВЫЕ ИГРЫ · ИНТЕЛЛЕКТ-КАРТЫ</text>
+</svg>

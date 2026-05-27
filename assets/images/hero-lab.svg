@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b3b7a"/>
+      <stop offset="100%" stop-color="#28d7ee"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef7ff"/>
+      <stop offset="100%" stop-color="#f7fbff"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#g2)" rx="36"/>
+  <!-- Academic pathway illustration -->
+  <g transform="translate(300,170)">
+    <!-- Timeline dots -->
+    <line x1="-150" y1="0" x2="150" y2="0" stroke="url(#g1)" stroke-width="3" opacity="0.2" stroke-linecap="round"/>
+    <!-- Milestone dots -->
+    <circle cx="-120" cy="0" r="12" fill="url(#g1)" opacity="0.7"/>
+    <text x="-120" y="4" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="10" fill="white">2004</text>
+    <circle cx="-40" cy="0" r="12" fill="url(#g1)" opacity="0.7"/>
+    <text x="-40" y="4" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="10" fill="white">2010</text>
+    <circle cx="40" cy="0" r="12" fill="url(#g1)" opacity="0.7"/>
+    <text x="40" y="4" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="10" fill="white">2019</text>
+    <circle cx="120" cy="0" r="14" fill="url(#g1)" opacity="0.9"/>
+    <text x="120" y="4" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="9" fill="white">NOW</text>
+    <!-- Labels -->
+    <text x="-120" y="30" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#65748b">Диплом</text>
+    <text x="-40" y="30" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#65748b">К.М.Н.</text>
+    <text x="40" y="30" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#65748b">Доцент</text>
+    <text x="120" y="30" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#0b3b7a" font-weight="700">Зав.каф.</text>
+    <!-- Rising arrow -->
+    <path d="M-130-40 L110-80 L120-90" fill="none" stroke="#28d7ee" stroke-width="2" opacity="0.4" stroke-linecap="round"/>
+    <path d="M110-80 L120-90 L110-95" fill="none" stroke="#28d7ee" stroke-width="2" opacity="0.4" stroke-linecap="round"/>
+  </g>
+  <!-- Book & shield -->
+  <g transform="translate(300,300)">
+    <path d="M-40-25 L0-35 L40-25 L40 15 L0 25 L-40 15z" fill="url(#g1)" opacity="0.15" stroke="url(#g1)" stroke-width="1.5"/>
+    <line x1="0" y1="-35" x2="0" y2="25" stroke="url(#g1)" stroke-width="1" opacity="0.3"/>
+  </g>
+  <text x="300" y="360" text-anchor="middle" font-family="Manrope,system-ui,sans-serif" font-weight="800" font-size="18" fill="#071f46" letter-spacing="-0.03em">ПРОФЕССИОНАЛЬНЫЙ ПУТЬ</text>
+  <text x="300" y="385" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12" fill="#65748b" letter-spacing="0.1em">ОТ ХИРУРГИИ К УНИВЕРСИТЕТСКОЙ ШКОЛЕ БЕЗОПАСНОСТИ</text>
+</svg>

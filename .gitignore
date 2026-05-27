@@ -1,0 +1,15 @@
+node_modules/
+design-audit/
+.o11y/
+server.js
+server_log.txt
+start.bat
+start_server.bat
+*.log
+*.php
+index.php
+test-artifacts/
+tools/
+design-audit.js
+package.json
+package-lock.json
